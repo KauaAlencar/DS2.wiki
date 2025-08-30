@@ -147,7 +147,7 @@ Permitir que um pedido seja registrado, validado em estoque, pago e enviado à c
 
 ---
 
-## 4) Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
+## 4) Diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
 
 
 <img width="380" height="669" alt="image" src="https://github.com/user-attachments/assets/d7e6b89c-308f-445d-b524-4fe2bdd5d831" />
