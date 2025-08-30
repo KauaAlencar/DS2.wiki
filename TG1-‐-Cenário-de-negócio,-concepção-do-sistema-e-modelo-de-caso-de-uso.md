@@ -168,4 +168,6 @@ Permitir que um pedido seja registrado, validado em estoque, pago e enviado à c
 * Configurar promoções
 
 
+<img width="380" height="669" alt="image" src="https://github.com/user-attachments/assets/d7e6b89c-308f-445d-b524-4fe2bdd5d831" />
+
 ---
