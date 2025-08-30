@@ -6,11 +6,11 @@
 
 ### Problema ou oportunidade percebida
 
-Hamburguerias de pequeno e médio porte ainda enfrentam dificuldades em organizar **pedidos (delivery, balcão, mesa, WhatsApp/telefone), estoque de insumos, produção e entregas**. Isso gera problemas como:
+Hamburguerias de pequeno e médio porte ainda enfrentam dificuldades em organizar **pedidos (delivery (Ifood, 99Food), balcão, mesa, telefone/Whatsapp), estoque, produção e entregas**. Isso gera problemas como:
 
 * Pedidos desorganizados vindos de múltiplos canais.
 * Falta de visibilidade do **estoque de insumos** (pães, blends, queijos, molhos, batatas).
-* **Erros em personalizações**: ponto da carne, troca de pão, adicionais ou remoções.
+* **Erros em personalizações**: ponto da carne, troca de pão/ingredientes, adicionais ou remoções.
 * Pouca análise de dados (vendas por horário, item mais vendido, margem por combo).
 
 ### Razão e justificativa
