@@ -1,6 +1,6 @@
 # TG1 — Cenário de negócio, concepção do sistema e modelo de caso de uso
 
-## Sistema: **Hamburgueria**
+## Sistema: **Hamburgueria de Bairro**
 
 ## 1) Cenário de negócio / Concepção
 
