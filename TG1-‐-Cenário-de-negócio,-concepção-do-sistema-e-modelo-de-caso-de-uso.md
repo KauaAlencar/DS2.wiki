@@ -147,25 +147,7 @@ Permitir que um pedido seja registrado, validado em estoque, pago e enviado à c
 
 ---
 
-## 4) Lista de casos de uso
-
-* Fazer pedido
-* Acompanhar pedido
-* Avaliar atendimento/produto
-* Registrar pedido
-* Editar pedido
-* Cancelar pedido
-* Definir prioridade de produção
-* Gerenciar estoque
-* Finalizar pagamento
-* Visualizar fila de produção
-* Atualizar status de preparo
-* Visualizar rota de entrega
-* Atualizar status de entrega
-* Gerenciar cardápio
-* Analisar relatórios financeiros
-* Planejar compras
-* Configurar promoções
+## 4) Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
 
 
 <img width="380" height="669" alt="image" src="https://github.com/user-attachments/assets/d7e6b89c-308f-445d-b524-4fe2bdd5d831" />
