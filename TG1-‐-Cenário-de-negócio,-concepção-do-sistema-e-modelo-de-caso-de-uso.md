@@ -13,7 +13,6 @@ Hamburguerias de pequeno e médio porte ainda enfrentam dificuldades em organiza
 * Pedidos desorganizados vindos de múltiplos canais.
 * Falta de visibilidade do **estoque de insumos** (pães, blends, queijos, molhos, batatas).
 * **Erros em personalizações**: ponto da carne, troca de pão, adicionais ou remoções.
-* Dificuldade em priorizar produção (cozinha/chapas) e entregas.
 * Pouca análise de dados (vendas por horário, item mais vendido, margem por combo).
 
 ### Razão e justificativa
@@ -42,12 +41,12 @@ Oferece pagamento integrado (**Pix, cartão, dinheiro**) e relatórios completos
 
 ### Critérios de qualidade
 
-✔ **Facilidade de uso** – interface simples e intuitiva.
-✔ **Automação com controle** – estoque baixado automaticamente, com ajustes manuais possíveis.
-✔ **Integrações** – Pix, TEF, impressão de cupom, WhatsApp, delivery.
-✔ **Segurança e estabilidade** – proteção de dados e alta disponibilidade.
-✔ **Flexibilidade** – pedidos personalizados, combos e promoções configuráveis.
-✔ **Suporte e evolução contínua** – atualizações e melhorias constantes.
+✅ **Facilidade de uso** – interface simples e intuitiva.
+✅**Automação com controle** – estoque baixado automaticamente, com ajustes manuais possíveis.
+✅**Integrações** – Pix, TEF, impressão de cupom, WhatsApp, delivery.
+✅**Segurança e estabilidade** – proteção de dados e alta disponibilidade.
+✅**Flexibilidade** – pedidos personalizados, combos e promoções configuráveis.
+✅**Suporte e evolução contínua** – atualizações e melhorias constantes.
 
 ---
 
