@@ -2,8 +2,6 @@
 
 ## Sistema: **Hamburgueria**
 
----
-
 ## 1) Cenário de negócio / Concepção
 
 ### Problema ou oportunidade percebida
@@ -41,12 +39,12 @@ Oferece pagamento integrado (**Pix, cartão, dinheiro**) e relatórios completos
 
 ### Critérios de qualidade
 
-✅ **Facilidade de uso** – interface simples e intuitiva.
-✅**Automação com controle** – estoque baixado automaticamente, com ajustes manuais possíveis.
-✅**Integrações** – Pix, TEF, impressão de cupom, WhatsApp, delivery.
-✅**Segurança e estabilidade** – proteção de dados e alta disponibilidade.
-✅**Flexibilidade** – pedidos personalizados, combos e promoções configuráveis.
-✅**Suporte e evolução contínua** – atualizações e melhorias constantes.
+* **Facilidade de uso** – interface simples e intuitiva.
+* **Automação com controle** – estoque baixado automaticamente, com ajustes manuais possíveis.
+* **Integrações** – Pix, TEF, impressão de cupom, WhatsApp, delivery.
+* **Segurança e estabilidade** – proteção de dados e alta disponibilidade.
+* **Flexibilidade** – pedidos personalizados, combos e promoções configuráveis.
+* **Suporte e evolução contínua** – atualizações e melhorias constantes.
 
 ---
 
