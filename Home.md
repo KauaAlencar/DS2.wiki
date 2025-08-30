@@ -16,5 +16,8 @@ TG1 – Cenário de Negócio, Concepção e Modelo de Caso de Uso
 * Gabriel Freitas Curral Miwa | 10435826
 * Victor Aguiar Santana | 10440059
 
+**Professor:**
+Gustavo Scalabrini Sampaio
+
 
 Disciplina: Desenvolvimento de Sistemas 2
