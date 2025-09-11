@@ -1,6 +1,4 @@
-# TG2 - Modelagem de Negócio e Prototipação
 
----
 
 ### 1. Modelagem de Domínio
 
