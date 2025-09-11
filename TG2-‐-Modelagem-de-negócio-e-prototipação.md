@@ -19,7 +19,7 @@ Esse padrão foi escolhido pois reflete diretamente o fluxo de um cliente dentro
 
 ### 3. Descrição da Modelagem
 
-Utilizamos o padrão Carrinho de Compras de forma integral, adaptando apenas as nomenclaturas para o contexto da hamburgueria (Pedido, ItemPedido, Produto). Não houve necessidade de grandes modificações na estrutura, apenas simplificamos a parte de pagamento, delegando ao PDV a responsabilidade de processar as transações. As entidades de estoque e usuários (atendente, cozinheiro, motoboy, gerente) foram descritas com base nos casos de uso definidos na TG1. ---
+Utilizamos o padrão Carrinho de Compras de forma integral, adaptando apenas as nomenclaturas para o contexto da hamburgueria (Pedido, ItemPedido, Produto). Não houve necessidade de grandes modificações na estrutura, apenas simplificamos a parte de pagamento, delegando ao PDV a responsabilidade de processar as transações. As entidades de estoque e usuários (atendente, cozinheiro, motoboy, gerente) foram descritas com base nos casos de uso definidos na TG1. 
 
 ## 🔹 Prototipação
 
