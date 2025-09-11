@@ -77,5 +77,3 @@ As telas foram prototipadas em **baixa fidelidade (wireframes)** usando o **Figm
 ### Observação
 
 Além das imagens exportadas do Figma, as descrições acima explicam **o objetivo de cada tela e as funções principais dos elementos**. Assim, quem visualizar a wiki compreenderá tanto a aparência quanto a usabilidade pensada para o sistema.
-
----
