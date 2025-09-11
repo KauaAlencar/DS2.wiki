@@ -52,7 +52,7 @@ As telas foram prototipadas em **baixa fidelidade (wireframes)** usando o **Figm
   * Resumo do valor total do pedido.
   * Seleção da forma de pagamento (Pix, cartão, dinheiro).
   * Botão **“Finalizar Pedido”**.
-    (image)
+    <img width="411" height="771" alt="image" src="https://github.com/user-attachments/assets/187f9ceb-339c-441a-9902-0f21fde82cf4" />
 
 ---
 
