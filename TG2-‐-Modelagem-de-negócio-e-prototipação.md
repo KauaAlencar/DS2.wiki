@@ -38,6 +38,7 @@ As telas foram prototipadas em **baixa fidelidade (wireframes)** usando o **Figm
   * Botão **“Adicionar ao Pedido”**.
   * Barra de categorias (hambúrgueres, combos, batatas, bebidas).
   * Ícone de acesso rápido ao carrinho.
+  * Ícone de acesso rápido ao perfil.
     
 <img width="411" height="771" alt="image" src="https://github.com/user-attachments/assets/4b0ff958-325d-42ce-a599-2ed406c3a687" />
 
