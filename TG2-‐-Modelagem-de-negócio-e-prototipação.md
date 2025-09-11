@@ -1,0 +1,77 @@
+# TG2 - Modelagem de Negócio e Prototipação
+
+---
+
+### 1. Modelagem de Domínio
+
+📌 **Modelo de Domínio – Sistema Hamburgueria**
+
+(imagem aqui)
+
+
+---
+
+### 2. Forma de Modelagem Utilizada
+
+➡️ **Utilizei o padrão Carrinho de Compras**
+
+Esse padrão foi escolhido pois reflete diretamente o fluxo de um cliente dentro de uma hamburgueria: escolher produtos, adicionar ao pedido (carrinho), revisar, pagar e finalizar.
+
+---
+
+### 3. Descrição da Modelagem
+
+Utilizamos o padrão Carrinho de Compras de forma integral, adaptando apenas as nomenclaturas para o contexto da hamburgueria (Pedido, ItemPedido, Produto). Não houve necessidade de grandes modificações na estrutura, apenas simplificamos a parte de pagamento, delegando ao PDV a responsabilidade de processar as transações. As entidades de estoque e usuários (atendente, cozinheiro, motoboy, gerente) foram descritas com base nos casos de uso definidos na TG1. ---
+
+## 🔹 Prototipação
+
+### Ferramenta
+
+As telas foram prototipadas em **baixa fidelidade (wireframes)** usando o **Figma**.
+
+### Telas do Protótipo
+
+#### **Tela Cardápio**
+
+* **Objetivo:** Apresentar as opções de hambúrgueres, combos, acompanhamentos e bebidas.
+* **Principais elementos e funções:**
+
+  * Lista de produtos com nome, imagem e preço.
+  * Botão **“Adicionar ao Pedido”**.
+  * Barra de categorias (hambúrgueres, combos, batatas, bebidas).
+  * Ícone de acesso rápido ao carrinho.
+    (image)
+
+---
+
+#### **Tela Carrinho**
+
+* **Objetivo:** Revisar os itens escolhidos e finalizar o pedido.
+* **Principais elementos e funções:**
+
+  * Lista de itens adicionados, com opção de editar/remover.
+  * Campo para observações (ex.: retirar cebola, ponto da carne).
+  * Resumo do valor total do pedido.
+  * Seleção da forma de pagamento (Pix, cartão, dinheiro).
+  * Botão **“Finalizar Pedido”**.
+    (image)
+
+---
+
+#### **Tela Perfil do Cliente**
+
+* **Objetivo:** Armazenar informações pessoais e histórico de pedidos.
+* **Principais elementos e funções:**
+
+  * Campos de cadastro/edição (nome, telefone, endereço).
+  * Histórico dos últimos pedidos realizados.
+  * Botão para atualizar dados.
+    (image)
+
+---
+
+### Observação
+
+Além das imagens exportadas do Figma, as descrições acima explicam **o objetivo de cada tela e as funções principais dos elementos**. Assim, quem visualizar a wiki compreenderá tanto a aparência quanto a usabilidade pensada para o sistema.
+
+---
