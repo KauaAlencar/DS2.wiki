@@ -38,7 +38,9 @@ As telas foram prototipadas em **baixa fidelidade (wireframes)** usando o **Figm
   * Botão **“Adicionar ao Pedido”**.
   * Barra de categorias (hambúrgueres, combos, batatas, bebidas).
   * Ícone de acesso rápido ao carrinho.
-    (image)
+    
+<img width="411" height="771" alt="image" src="https://github.com/user-attachments/assets/4b0ff958-325d-42ce-a599-2ed406c3a687" />
+
 
 ---
 
@@ -52,7 +54,9 @@ As telas foram prototipadas em **baixa fidelidade (wireframes)** usando o **Figm
   * Resumo do valor total do pedido.
   * Seleção da forma de pagamento (Pix, cartão, dinheiro).
   * Botão **“Finalizar Pedido”**.
-    <img width="411" height="771" alt="image" src="https://github.com/user-attachments/assets/187f9ceb-339c-441a-9902-0f21fde82cf4" />
+    
+<img width="400" height="806" alt="image" src="https://github.com/user-attachments/assets/9d6f8a8a-fb07-4887-a9c5-b84c50f15e07" />
+
 
 ---
 
@@ -64,7 +68,9 @@ As telas foram prototipadas em **baixa fidelidade (wireframes)** usando o **Figm
   * Campos de cadastro/edição (nome, telefone, endereço).
   * Histórico dos últimos pedidos realizados.
   * Botão para atualizar dados.
-    (image)
+   
+<img width="335" height="687" alt="image" src="https://github.com/user-attachments/assets/491e0f5f-9265-4c43-9917-9405ed07ea4d" />
+
 
 ---
 
