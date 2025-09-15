@@ -4,7 +4,7 @@
 
 📌 **Modelo de Domínio – Sistema Hamburgueria**
 
-(imagem aqui)
+![Imagem do WhatsApp de 2025-09-14 à(s) 23 38 44_1b423d83](https://github.com/user-attachments/assets/7a5511f9-4dbe-4b57-b070-830dfbac458e)
 
 
 ---
