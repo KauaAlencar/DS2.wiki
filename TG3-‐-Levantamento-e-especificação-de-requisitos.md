@@ -5,8 +5,8 @@
 | Versão              | Data       | Descrição                                                                 | Autor(es)                        |
 |---------------------|-----------|---------------------------------------------------------------------------|----------------------------------|
 | Minuta da Concepção | 01/01/2025 | Primeira minuta. A ser refinada, principalmente durante a elaboração.      | Gustavo                          |
-| 1.0                 | 26/09/2025 | Consolidação inicial dos requisitos funcionais, não funcionais e de negócio | Kauã, Moisés, Gabriel, Victor    |
-| 1.1                 | 27/09/2025 | Expansão dos requisitos não funcionais (segurança, usabilidade, confiabilidade, desempenho, acessibilidade e compatibilidade) | Kauã  |
+| 1.0                 | 23/09/2025 | Consolidação inicial dos requisitos funcionais, não funcionais e de negócio | Kauã, Moisés, Gabriel, Victor    |
+| 1.1                 | 26/09/2025 | Expansão dos requisitos não funcionais (segurança, usabilidade, confiabilidade, desempenho, acessibilidade e compatibilidade) | Kauã  |
 
 ---
 
