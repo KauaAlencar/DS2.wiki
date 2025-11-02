@@ -7,7 +7,7 @@ Considerando o caso de uso que especificamos no TG1 – **Aceitar Pedido**.
 
 ## Diagrama de Sequência — *Aceitar Pedido*
 
-![Diagrama TG4](image)
+<img width="912" height="658" alt="image" src="https://github.com/user-attachments/assets/841ec9c5-b896-49c2-8bef-dd5dd446b28f" />
 
 ---
 
