@@ -13,7 +13,7 @@ Considerando o caso de uso que especificamos no TG1 – **Aceitar Pedido**.
 
 ## Descrição dos Padrões GRASP Aplicados e Motivo da Utilização
 
-### **Controlador (Controller)**
+### **Controlador**
 
 O padrão *Controller* foi aplicado por meio da classe **`PedidoController`**, que atua como intermediária entre a interface do usuário (**`TelaPedido`**) e as regras de negócio.
 Essa classe é responsável por coordenar as ações do caso de uso, como a verificação de estoque, a criação do objeto **`Pedido`** e o acionamento da produção na cozinha.
@@ -23,7 +23,7 @@ Isso centraliza o controle da lógica de aplicação e evita que a interface con
 
 ---
 
-### **Criador (Creator)**
+### **Criador **
 
 A responsabilidade de criação do objeto **`Pedido`** foi atribuída à classe **`PedidoService`**, pois ela possui as informações necessárias para criar a instância e já está fortemente relacionada ao processo.
 A criação ocorre de forma encapsulada, a partir das informações validadas pelo carrinho e pelo estoque.
@@ -32,7 +32,7 @@ A criação ocorre de forma encapsulada, a partir das informações validadas pe
 
 ---
 
-### **Especialista na Informação (Information Expert)**
+### **Especialista na Informação **
 
 A verificação de disponibilidade no estoque é delegada ao objeto **`EstoqueService`**, que é o especialista em manter e fornecer dados sobre os itens disponíveis.
 Da mesma forma, a responsabilidade de **produzir o pedido** é atribuída à **`CozinhaService`**, especialista no processo de preparação.
@@ -60,7 +60,7 @@ Assim, o domínio fica protegido de mudanças nas implementações dessas camada
 
 ---
 
-### **Polimorfismo (Opcional)**
+### **Polimorfismo**
 
 Caso existam diferentes estratégias de produção (como lanches, bebidas ou sobremesas), o serviço de cozinha pode adotar **múltiplas implementações** da mesma interface.
 
