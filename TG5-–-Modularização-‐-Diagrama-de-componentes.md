@@ -44,7 +44,7 @@ Gateway externo de captura e autorização financeira.
 
 * Fornece interface provedora utilizada pelo **PDV** para processar pagamentos (cartão, PIX, etc.).
 
-#### **App Motoboy (iFood, 99, etc.)**
+#### **App Entregas (iFood, 99, etc.)**
 
 Aplicativos externos de logística e recebimento de pedidos.
 
