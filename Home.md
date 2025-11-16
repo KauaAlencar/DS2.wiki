@@ -6,11 +6,11 @@ Este projeto foi desenvolvido com o objetivo de propor uma solução tecnológic
 
 **Estrutura da Documentação**
 
-TG1 – Cenário de Negócio, Concepção e Modelo de Caso de Uso
-TG2 ‐ Modelagem de negócio e prototipação 
-TG3 - Levantamento e especificação de requisitos 
-TG4 - Modelos de interação com aplicação de padrões GRASP 
-TG5 - Modularização ‐ Diagrama de componentes
+TG1 – Cenário de Negócio, Concepção e Modelo de Caso de Uso.
+TG2 ‐ Modelagem de negócio e prototipação.
+TG3 - Levantamento e especificação de requisitos.
+TG4 - Modelos de interação com aplicação de padrões GRASP. 
+TG5 - Modularização ‐ Diagrama de componentes.
 
 
 **Equipe**
