@@ -11,7 +11,7 @@ O PDV funciona como componente central de gerenciamento de vendas, orquestrando 
 
 ---
 
-### ** Descrição dos Componentes e Conexões**
+###  Descrição dos Componentes e Conexões
 
 #### **SGBD – Banco de Dados**
 
