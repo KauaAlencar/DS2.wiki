@@ -4,7 +4,7 @@
 
 O projeto utiliza uma arquitetura dividida em quatro camadas principais, garantindo separação de responsabilidades e organização modular.
 
-<img width="399" height="495" alt="image" src="https://github.com/user-attachments/assets/01046203-e945-4473-818d-2c28923ff65f" />
+<img width="436" height="586" alt="image" src="https://github.com/user-attachments/assets/6526d2ca-c3ac-4630-b3ed-39e1eacef8c0" />
 
 ### **1. Camada de Apresentação**
 
